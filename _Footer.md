@@ -1,0 +1,1 @@
+# Copyright © Acquittal Search 2017
